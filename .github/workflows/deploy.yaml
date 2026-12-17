@@ -25,10 +25,10 @@ jobs:
 
     - name: Deploy to Production
       if: startsWith(github.ref, 'refs/tags/')
-      uses: brave-intl/general-docker-build-pipeline-action@f6f89e09b9852b518ddcd9f4f65d13627a918713 # v1.0.41
+      uses: brave-intl/general-docker-build-pipeline-action@447249a62cd63fcae2f3afd5e911e834c57d1432 # v1.0.49
       env:
         GITHUB_REF_OVERRIDE: refs/heads/production
 
     - name: Deploy Branch
       if: github.ref == 'refs/heads/master'
-      uses: brave-intl/general-docker-build-pipeline-action@f6f89e09b9852b518ddcd9f4f65d13627a918713 # v1.0.41
+      uses: brave-intl/general-docker-build-pipeline-action@447249a62cd63fcae2f3afd5e911e834c57d1432 # v1.0.49
