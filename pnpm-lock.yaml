@@ -181,7 +181,7 @@ importers:
         version: 3.1148.0
       '@hono/node-server':
         specifier: 2.1.6
-        version: 2.1.6(hono@4.13.16)
+        version: 2.1.6(hono@4.13.28)
       '@prometheus-io/client':
         specifier: 0.16.1
         version: 0.16.1
@@ -195,11 +195,11 @@ importers:
         specifier: 2.29.0
         version: 2.29.0(typescript@7.0.2)
       hono:
-        specifier: 4.13.16
-        version: 4.13.16
+        specifier: 4.13.28
+        version: 4.13.28
       mppx:
         specifier: 0.13.6
-        version: 0.13.6(@x402/core@2.29.0)(hono@4.13.16)(typescript@7.0.2)(viem@2.57.3(typescript@7.0.2)(zod@4.6.7))
+        version: 0.13.6(@x402/core@2.29.0)(hono@4.13.28)(typescript@7.0.2)(viem@2.57.3(typescript@7.0.2)(zod@4.6.7))
       ox:
         specifier: 0.14.45
         version: 0.14.45(typescript@7.0.2)(zod@4.6.7)
@@ -833,8 +833,8 @@ packages:
     resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
     engines: {node: '>=8'}
 
-  hono@4.13.16:
-    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   isows@1.0.7:
@@ -1439,9 +1439,9 @@ snapshots:
   '@biomejs/cli-win32-x64@2.5.12':
     optional: true
 
-  '@hono/node-server@2.1.6(hono@4.13.16)':
+  '@hono/node-server@2.1.6(hono@4.13.28)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.28
 
   '@jridgewell/resolve-uri@3.1.2': {}
 
@@ -1775,7 +1775,7 @@ snapshots:
 
   has-flag@4.0.0: {}
 
-  hono@4.13.16: {}
+  hono@4.13.28: {}
 
   isows@1.0.7(ws@8.21.0):
     dependencies:
@@ -1844,7 +1844,7 @@ snapshots:
     dependencies:
       obliterator: 1.6.1
 
-  mppx@0.13.6(@x402/core@2.29.0)(hono@4.13.16)(typescript@7.0.2)(viem@2.57.3(typescript@7.0.2)(zod@4.6.7)):
+  mppx@0.13.6(@x402/core@2.29.0)(hono@4.13.28)(typescript@7.0.2)(viem@2.57.3(typescript@7.0.2)(zod@4.6.7)):
     dependencies:
       '@stripe/stripe-js': 9.17.0
       eventsource-parser: 4.1.1
@@ -1854,7 +1854,7 @@ snapshots:
       zod: 4.6.7
     optionalDependencies:
       '@x402/core': 2.29.0
-      hono: 4.13.16
+      hono: 4.13.28
     transitivePeerDependencies:
       - typescript
 
